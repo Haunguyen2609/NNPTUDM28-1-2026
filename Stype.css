@@ -1,0 +1,125 @@
+:root {
+    --primary-color: #1f73e6;
+    --text-color: #333;
+    --bg-color: #e8f3f0;
+    --card-bg: #fff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 95%;
+    margin: 20px auto;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.product-table thead {
+    background: #e8eaed;
+}
+
+.product-table th {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    font-size: 13px;
+    font-weight: bold;
+    color: #202124;
+}
+
+.product-table tbody tr {
+    background: #e8f3f0;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-table tbody tr:hover {
+    background: #d9ebe7;
+}
+
+.product-table td {
+    padding: 12px;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-table .id {
+    background: #1f73e6;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 6px 10px;
+    display: inline-block;
+    min-width: 30px;
+    text-align: center;
+}
+
+.product-table .title {
+    font-weight: 600;
+    color: #202124;
+}
+
+.product-table .slug {
+    color: #d946a6;
+    font-style: italic;
+}
+
+.product-table .price {
+    color: #1e8e3e;
+    font-weight: bold;
+}
+
+.product-table .description {
+    color: #5f6368;
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.product-table .category {
+    color: #1f73e6;
+    font-weight: 500;
+}
+
+.product-table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: #eee;
+}
+
+.loading, .error {
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2rem;
+}
+
+.error {
+    color: #e74c3c;
+}
+
+.hidden {
+    display: none;
+}
